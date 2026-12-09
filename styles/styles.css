@@ -8,8 +8,8 @@ Comments starting with TO-DO may be left in for reference or removed entirely: a
 You are discouraged from changing any provided CSS.
 
 ***** colour palette: *****
-- mustard yellow (used for header, footer, and buttons): #E5AF42
-- cornflower blue (used for hover states): #4278e5
+- NOT mustard yellow (used for header, footer, and buttons): #1794e1
+- cornflower blue but more saturated (used for hover states): #1f5fdf
 */
 /* TO DO:
     - first-level headings are size 48px, centered vertically and horizontally in the available space.
@@ -90,7 +90,7 @@ h2 {
 }
 
 .fake-button {
-    background-color: #E5AF42;
+    background-color: #1794e1;
     justify-self: center;
     line-height: 3;
     border: 1px solid black;
@@ -113,13 +113,13 @@ main a:hover, footer a:hover {
 .fake-button:hover, .blue-hover:hover {
     text-decoration: underline;
     color: white;
-    background-color: #4278e5;
+    background-color: #054ddc;
     cursor: pointer;
 }
 
 /************* header/footer styling *************/
 header, footer {
-    background-color: #E5AF42;
+    background-color: #1794e1;
 }
 
 header {
@@ -211,7 +211,7 @@ footer {
 }
 
 .clicked{
-    background-color: #E5AF42;
+    background-color: #1794e1;
 }
 
 /************* contact page *************/
